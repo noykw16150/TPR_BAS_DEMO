@@ -1,0 +1,4 @@
+<template>
+    <v-container />
+
+</template>
